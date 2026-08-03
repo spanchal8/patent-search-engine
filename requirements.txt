@@ -1,0 +1,12 @@
+# Part 1 uses only the Python standard library, so it runs with nothing installed.
+# Python 3.8 or newer is enough.
+
+# Part 3 (semantic search) needs these two. Install with:
+#   pip install sentence-transformers numpy
+# The first run downloads the all-MiniLM-L6-v2 model, about 90 MB, one time.
+sentence-transformers>=2.2.0
+numpy>=1.21.0
+
+# Optional alternative for Part 1 if you would rather use a library than the
+# built in BM25:
+# rank-bm25==0.2.2
